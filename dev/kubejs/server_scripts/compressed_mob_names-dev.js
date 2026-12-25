@@ -281,11 +281,11 @@ ${getBenchSideDisplayMsg('client')}
 §8----------------
 §a§lRepaired
 §7Total: §f${jstCompressedFixed}
-§7Since reset: §f 0
+§7Since reset: §f${benchTime.repaired}
 §8----------------
 §c§lErrors
 §7Total: §f${jstCompressedErrors}
-§7Since reset: §f 0
+§7Since reset: §f${benchTime.errors}
 §8----------------`
 }
 
@@ -391,8 +391,7 @@ ServerEvents.commandRegistry(function (event) {
                 return src.hasPermission(2)
             })
             .executes(function (ctx) {
-                resetBenchBucket(benchTime.client)
-                resetBenchBucket(benchTime.server)
+                resetBenchCounters()
                 ctx.source.sendSuccess('§e[SpawnBench] Counters cleared.', false)
                 return 1
             })

@@ -58,7 +58,7 @@ The script is designed to be idempotent: processing an entity that is already co
 
 ## Attribution
 
-The original `compressed_mob_names.js` repair script was authored by the [Just Sky Things](https://www.curseforge.com/minecraft/modpacks/just-sky-things) modpack developer [Rick Hinfelaar](https://www.curseforge.com/members/rickscreations/projects).
+The original `compressed_mob_names.js` repair script was authored by the [Just Sky Things](https://www.curseforge.com/minecraft/modpacks/just-sky-things) modpack developer [Rick Hinfelaar](https://www.curseforge.com/members/rickscreations/projects) - [[GitHub]](https://github.com/RickHinfelaar).
 
 This revised version builds upon that original script, with permission from the original author. It includes changes to compression-state reconciliation, custom-name handling, event timing, and robustness.
 

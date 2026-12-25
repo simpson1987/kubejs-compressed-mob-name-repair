@@ -116,4 +116,4 @@ When comparing script changes, use the same environment, entity workload, and te
 
 ## License
 
-This development version is distributed under the MIT License. See the repository's [LICENSE]([LICENSE](LICENSE)) file.
+This development version is distributed under the MIT License. See the repository's [LICENSE](../LICENSE) file.

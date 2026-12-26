@@ -59,11 +59,16 @@ The script is designed to be idempotent: processing an entity that is already co
 ## Performance
 
 Measured locally on a 2013 Intel Xeon E5-2650 v2 @ 2.6 GHz (2013) using the development benchmark: (modern gaming PCs will typically be much faster)
-
 | Test Scenario | Entities | Server Avg | Client Avg |
 | --- | --- | --- | --- |
 | Controlled spawn test (5,000 mobs + 5,000 items over 100 ticks) | 10,000 | 27.04 µs | 9.33 µs |
 | Live mob farm (~2.5 min with maxed Apotheosis Echoing spawners) | 16,934 | 27.42 µs | 11.98 µs |
+
+Measured locally on the same dedicated server instance with chunk-loaded Apotheosis Echoing mob spawners running (actual results vary by hardware and workload):
+| CPU | Release Year | Server Avg | Overhead per 100 Entities |
+| --- | --- | --- | --- |
+| Intel Xeon E5-2650 v2 @ 2.6 GHz | 2013 | 24.22 µs | ~2.42 ms |
+| AMD Ryzen 5 7600X @ 4.7 GHz | 2022 | 6.41 µs | ~0.64 ms |
 
 *Note: Individual maximum timings can occasionally spike due to JVM garbage collection or OS scheduling, while steady-state execution adds negligible overhead to server tick times.*
 

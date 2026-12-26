@@ -72,6 +72,20 @@ Measured locally on the same dedicated server instance with chunk-loaded Apotheo
 
 *Note: Individual maximum timings can occasionally spike due to JVM garbage collection or OS scheduling, while steady-state execution adds negligible overhead to server tick times.*
 
+<details>
+<summary>View my Just Sky Things base & mob farm screenshots used during the tests</summary>
+
+| Apotheosis Spawner Stats | Running Mob Farm |
+| :---: | :---: |
+| ![Maxed Apotheosis spawners and mob grinder](images/spawner_stats.png) | ![running_mob_farm.png](images/running_mob_farm.png) |
+| *3× maxed Apotheosis Echoing spawners + Looting 10 grinder* |*Mob farm actively running during the performance test*  |
+
+| Geore Farm | Mystical Agriculture | Base Overview |
+|:---:|:---:|:---:|
+| ![geore_farm.png](images/geore_farm.png)  | ![mystical_farm.png](images/mystical_farm.png)  |  ![base overview](images/base-overview.png) |
+| *Modest GeOre farm*  | *Small Mystical Agriculture Farm*  |  *Base area and chunks kept loaded during the dedicated-server test*  |
+
+</details>
 
 ## Attribution
 

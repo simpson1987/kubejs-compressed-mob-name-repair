@@ -56,6 +56,18 @@ It then reconciles the entity's custom name with its compression state:
 
 The script is designed to be idempotent: processing an entity that is already correct should not modify its name again.
 
+## Performance
+
+Measured locally on a 2013 Intel Xeon E5-2650 v2 @ 2.6 GHz (2013) using the development benchmark: (modern gaming PCs will typically be much faster)
+
+| Test Scenario | Entities | Server Avg | Client Avg |
+| --- | --- | --- | --- |
+| Controlled spawn test (5,000 mobs + 5,000 items over 100 ticks) | 10,000 | 27.04 µs | 9.33 µs |
+| Live mob farm (~2.5 min with maxed Apotheosis Echoing spawners) | 16,934 | 27.42 µs | 11.98 µs |
+
+*Note: Individual maximum timings can occasionally spike due to JVM garbage collection or OS scheduling, while steady-state execution adds negligible overhead to server tick times.*
+
+
 ## Attribution
 
 The original `compressed_mob_names.js` repair script was authored by the [Just Sky Things](https://www.curseforge.com/minecraft/modpacks/just-sky-things) modpack developer [Rick Hinfelaar](https://www.curseforge.com/members/rickscreations/projects) - [[GitHub]](https://github.com/RickHinfelaar).

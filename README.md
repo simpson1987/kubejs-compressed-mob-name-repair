@@ -58,7 +58,7 @@ The script is designed to be idempotent: processing an entity that is already co
 
 ## Performance
 
-Measured locally on a 2013 Intel Xeon E5-2650 v2 @ 2.6 GHz (2013) using the development benchmark: (modern gaming PCs will typically be much faster)
+Measured locally on an Intel Xeon E5-2650 v2 @ 2.6 GHz (2013) using the development benchmark: (modern gaming PCs will typically be much faster)
 | Test Scenario | Entities | Server Avg | Client Avg |
 | --- | --- | --- | --- |
 | Controlled spawn test (5,000 mobs + 5,000 items over 100 ticks) | 10,000 | 27.04 µs | 9.33 µs |
@@ -70,7 +70,7 @@ Measured locally on the same dedicated server instance with chunk-loaded Apotheo
 | Intel Xeon E5-2650 v2 @ 2.6 GHz | 2013 | 24.22 µs | ~2.42 ms |
 | AMD Ryzen 5 7600X @ 4.7 GHz | 2022 | 6.41 µs | ~0.64 ms |
 
-*Note: Individual maximum timings can occasionally spike due to JVM garbage collection or OS scheduling, while steady-state execution adds negligible overhead to server tick times.*
+*Note: Individual maximum timings can occasionally spike due to JVM garbage collection or OS scheduling. In these tests, average handler execution time was negligible relative to normal server tick intervals.*
 
 <details>
 <summary>View my Just Sky Things base & mob farm screenshots used during the tests</summary>

@@ -12,6 +12,9 @@
  *
  * Repository: https://github.com/simpson1987/kubejs-compressed-mob-name-repair
  *
+ * Repairs compressed mob names and keeps each mob's visible name
+ * consistent with its actual Ex Compressum compression state.
+ *
  * Development version containing additional diagnostics and benchmarking
  * functionality. Not intended for normal production use.
  */

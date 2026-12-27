@@ -12,8 +12,8 @@
  *
  * Repository: https://github.com/simpson1987/kubejs-compressed-mob-name-repair
  *
- * Repairs compressed mob names by restoring their original names
- * and clearing the compressed marker.
+ * Repairs compressed mob names and keeps each mob's visible name
+ * consistent with its actual Ex Compressum compression state.
  */
 // Reports #16 (kicked on join: "Failed to decode packet clientbound/minecraft:set_entity_data").
 // Ex Compressum 21.1.16.0 renames a compressed mob to "Compressed <getName()>" and keeps its

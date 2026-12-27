@@ -1,6 +1,20 @@
-// Copyright (c) 2026 simpson1987
-// Licensed under the MIT License (see LICENSE file in the repository)
-//
+/**
+ * Compressed Mob Name Repair — Development Version
+ *
+ * Original script: Rick Hinfelaar
+ * Revised version: simpson1987
+ *
+ * Copyright (c) 2026 RickHinfelaar
+ * Copyright (c) 2026 simpson1987
+ *
+ * Licensed under the MIT License.
+ * See LICENSE in the repository root for the full license text.
+ *
+ * Repository: https://github.com/simpson1987/kubejs-compressed-mob-name-repair
+ *
+ * Repairs compressed mob names by restoring their original names
+ * and clearing the compressed marker.
+ */
 // Reports #16 (kicked on join: "Failed to decode packet clientbound/minecraft:set_entity_data").
 // Ex Compressum 21.1.16.0 renames a compressed mob to "Compressed <getName()>" and keeps its
 // "already rolled" flag in Balm data. Balm 21.0.68 on NeoForge hands back an unattached tag while

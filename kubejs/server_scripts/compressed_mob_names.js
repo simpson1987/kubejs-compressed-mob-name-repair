@@ -4,8 +4,8 @@
  * Original script: Rick Hinfelaar
  * Revised version: simpson1987
  *
- * Copyright (c) 2026 RickHinfelaar
- * Copyright (c) 2026 simpson1987
+ * Copyright (c) 2026 RickHinfelaar (original script)
+ * Copyright (c) 2026 simpson1987 (revised version)
  *
  * Licensed under the MIT License.
  * See LICENSE in the repository root for the full license text.

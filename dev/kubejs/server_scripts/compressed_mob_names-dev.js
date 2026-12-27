@@ -12,6 +12,9 @@
  *
  * Repository: https://github.com/simpson1987/kubejs-compressed-mob-name-repair
  *
+ * Original script developed for Just Sky Things:
+ * https://www.curseforge.com/minecraft/modpacks/just-sky-things
+ *
  * Repairs compressed mob names and keeps each mob's visible name
  * consistent with its actual Ex Compressum compression state.
  *
